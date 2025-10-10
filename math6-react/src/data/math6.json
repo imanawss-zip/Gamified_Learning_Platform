@@ -1,0 +1,324 @@
+{
+  "subject": "Mathematics",
+  "grade": 6,
+  "chapters": [
+    {
+      "id": "knowing-our-numbers",
+      "title": "Knowing Our Numbers",
+      "tags": ["Numbers", "Place Value"],
+      "concepts": [
+        "Reading and writing large numbers using Indian and International system.",
+        "Place value and face value; comparing numbers.",
+        "Estimation and rounding to nearest tens/hundreds/thousands."
+      ],
+      "examples": [
+        "Write 5,47,082 in words (Indian system).",
+        "Round 68,945 to the nearest thousand.",
+        "Compare 3,45,678 and 3,54,678."
+      ],
+      "outcomes": [
+        "Understand place value up to lakhs/millions.",
+        "Perform estimation for quick calculations.",
+        "Compare and order large numbers correctly."
+      ],
+      "practice": [
+        { "q": "Round 48,736 to nearest hundred", "answer": "48,700", "solution": "Look at tens digit (3 < 5), so round down to 48,700." },
+        { "q": "Write 7,20,305 in words (Indian)", "answer": "Seven lakh twenty thousand three hundred five", "solution": "Break as 7,20,305 = 7 lakh + 20 thousand + 305." }
+      ],
+      "quiz": [
+        { "id": "k1", "type": "mcq", "text": "Which digit is at the ten-thousands place in 5,47,082?", "options": ["5","4","7","0"], "answer": 2, "difficulty": "easy" },
+        { "id": "k2", "type": "fib", "text": "48,736 rounded to nearest thousand is ____.", "answer": "49,000", "difficulty": "easy" },
+        { "id": "k3", "type": "short", "text": "Explain the difference between place value and face value with an example.", "answer": "", "difficulty": "medium" }
+      ]
+    },
+
+    {
+      "id": "whole-numbers",
+      "title": "Whole Numbers",
+      "tags": ["Natural Numbers", "Properties"],
+      "concepts": [
+        "Whole numbers start from 0, natural numbers from 1.",
+        "Properties: Closure, Commutativity, Associativity, Distributive law.",
+        "Number line representation; successor and predecessor."
+      ],
+      "examples": [
+        "Show 5 + 3 and 3 + 5 on number line.",
+        "Check if subtraction is closed for whole numbers.",
+        "Use distributive property: 12×(7+3)."
+      ],
+      "outcomes": [
+        "Differentiate whole and natural numbers.",
+        "Apply properties to simplify calculations.",
+        "Use number line for basic operations."
+      ],
+      "practice": [
+        { "q": "Is subtraction closed for whole numbers? (yes/no)", "answer": "no", "solution": "Example: 2-5 = -3 not a whole number." },
+        { "q": "Compute 12×(7+3) using distributive property", "answer": "120", "solution": "12×7 + 12×3 = 84 + 36 = 120" }
+      ],
+      "quiz": [
+        { "id": "w1", "type": "mcq", "text": "Identity element for addition of whole numbers is", "options": ["0","1","-1","None"], "answer": 0, "difficulty": "easy" },
+        { "id": "w2", "type": "fib", "text": "Successor of 9,999 is ____.", "answer": "10,000", "difficulty": "easy" },
+        { "id": "w3", "type": "short", "text": "State and illustrate commutative property of addition.", "answer": "", "difficulty": "medium" }
+      ]
+    },
+
+    {
+      "id": "integers",
+      "title": "Integers",
+      "tags": ["Negative", "Number Line"],
+      "concepts": [
+        "Integers include negatives, zero, and positives.",
+        "Opposite numbers; absolute value.",
+        "Addition/subtraction on number line."
+      ],
+      "examples": [
+        "Find |−7| and opposite of −5.",
+        "Add −3 and 5 using number line.",
+        "Compare −4 and −6."
+      ],
+      "outcomes": [
+        "Represent integers on number line.",
+        "Perform basic operations with signs.",
+        "Interpret absolute value."
+      ],
+      "practice": [
+        { "q": "|−12| equals", "answer": "12", "solution": "Absolute value ignores sign." },
+        { "q": "Which is greater, −4 or −6?", "answer": "−4", "solution": "−4 is to the right of −6 on number line." }
+      ],
+      "quiz": [
+        { "id": "i1", "type": "mcq", "text": "Opposite of −9 is", "options": ["9","−9","0","1"], "answer": 0, "difficulty": "easy" },
+        { "id": "i2", "type": "fib", "text": "|−15| = ____.", "answer": "15", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "fractions",
+      "title": "Fractions",
+      "tags": ["Proper", "Equivalent"],
+      "concepts": [
+        "Fractions as parts of a whole; proper, improper, mixed.",
+        "Equivalent fractions and simplest form.",
+        "Addition/subtraction with like and unlike denominators."
+      ],
+      "examples": [
+        "Convert 7/4 to mixed number.",
+        "Find 2 equivalent fractions of 3/5.",
+        "Add 1/4 and 2/3."
+      ],
+      "outcomes": [
+        "Identify fraction types.",
+        "Reduce to simplest form.",
+        "Operate on fractions." 
+      ],
+      "practice": [
+        { "q": "Simplify 18/24", "answer": "3/4", "solution": "Divide numerator and denominator by 6." },
+        { "q": "1/4 + 2/3 = ? (as improper fraction)", "answer": "11/12", "solution": "LCM 12: 1/4=3/12, 2/3=8/12, sum=11/12." }
+      ],
+      "quiz": [
+        { "id": "f1", "type": "mcq", "text": "3/4 is equivalent to", "options": ["6/8","9/16","12/20","15/24"], "answer": 0, "difficulty": "easy" },
+        { "id": "f2", "type": "fib", "text": "Simplest form of 20/30 is ____.", "answer": "2/3", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "decimals",
+      "title": "Decimals",
+      "tags": ["Place Value", "Money"],
+      "concepts": [
+        "Place value to tenths/hundredths.",
+        "Comparison of decimals.",
+        "Use in money and measurement."
+      ],
+      "examples": [
+        "Compare 3.45 and 3.5.",
+        "Express 75 paise in rupees.",
+        "Add 2.35 and 0.7."
+      ],
+      "outcomes": [
+        "Read/write decimals to 2 places.",
+        "Compare decimal numbers.",
+        "Add/subtract decimals."
+      ],
+      "practice": [
+        { "q": "0.75 rupees equals ___ paise", "answer": "75", "solution": "1 rupee = 100 paise; 0.75×100 = 75." },
+        { "q": "2.35 + 0.7 =", "answer": "3.05", "solution": "Align decimal points: 2.35 + 0.70 = 3.05." }
+      ],
+      "quiz": [
+        { "id": "d1", "type": "mcq", "text": "Greater number is", "options": ["3.45","3.5"], "answer": 1, "difficulty": "easy" },
+        { "id": "d2", "type": "fib", "text": "0.07 = ____ hundredths.", "answer": "7", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "mensuration",
+      "title": "Mensuration",
+      "tags": ["Perimeter", "Area"],
+      "concepts": [
+        "Perimeter of rectangle/square.",
+        "Area of rectangle and square.",
+        "Units and conversions."
+      ],
+      "examples": [
+        "Perimeter of rectangle l=8, w=3.",
+        "Area of square side 7.",
+        "Convert 300 cm to m."
+      ],
+      "outcomes": [
+        "Compute perimeters.",
+        "Compute areas.",
+        "Use correct units."
+      ],
+      "practice": [
+        { "q": "Perimeter of a square side 6", "answer": "24", "solution": "4×side = 24." },
+        { "q": "Area of rectangle l=9, w=5", "answer": "45", "solution": "l×w = 45." }
+      ],
+      "quiz": [
+        { "id": "m1", "type": "mcq", "text": "Area of square with side 10 is", "options": ["20","40","100","200"], "answer": 2, "difficulty": "easy" },
+        { "id": "m2", "type": "fib", "text": "300 cm = ____ m.", "answer": "3", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "data-handling",
+      "title": "Data Handling",
+      "tags": ["Tally", "Pictograph"],
+      "concepts": [
+        "Collecting and organizing data.",
+        "Tally marks and pictographs.",
+        "Interpreting simple bar graphs."
+      ],
+      "examples": [
+        "Make a tally of fruit preferences.",
+        "Draw a pictograph with key = 2.",
+        "Read values from a bar graph."
+      ],
+      "outcomes": [
+        "Create and read simple charts.",
+        "Interpret pictorial data.",
+        "Answer questions on graphs."
+      ],
+      "practice": [
+        { "q": "If one picture = 2 students, 8 pictures represent ___ students", "answer": "16", "solution": "8×2 = 16." },
+        { "q": "Highest bar in a graph indicates ____", "answer": "maximum", "solution": "Largest value." }
+      ],
+      "quiz": [
+        { "id": "dh1", "type": "mcq", "text": "Tally mark for 5 is", "options": ["||||","||||/","|/|||","/||||"], "answer": 1, "difficulty": "easy" },
+        { "id": "dh2", "type": "fib", "text": "If key=2, 5 pictures denote ____.", "answer": "10", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "geometry",
+      "title": "Basic Geometry",
+      "tags": ["Shapes", "Angles"],
+      "concepts": [
+        "Points, lines, line segments, rays.",
+        "Polygons and triangles; vertices, edges.",
+        "Right, acute, obtuse angles."
+      ],
+      "examples": [
+        "Identify rays and segments in a figure.",
+        "Name a triangle by its sides.",
+        "Classify given angles."
+      ],
+      "outcomes": [
+        "Use correct terms for shapes.",
+        "Classify triangles/angles.",
+        "Identify parts of polygons."
+      ],
+      "practice": [
+        { "q": "Angle > 90° and < 180° is", "answer": "obtuse", "solution": "Definition of obtuse angle." },
+        { "q": "Triangle with all sides equal is", "answer": "equilateral", "solution": "All sides congruent." }
+      ],
+      "quiz": [
+        { "id": "g1", "type": "mcq", "text": "A part of a line with two endpoints is a", "options": ["ray","line","line segment","curve"], "answer": 2, "difficulty": "easy" },
+        { "id": "g2", "type": "fib", "text": "Triangle with all angles < 90° is ____ triangle.", "answer": "acute", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "algebra",
+      "title": "Introduction to Algebra",
+      "tags": ["Variables", "Expressions"],
+      "concepts": [
+        "Use of letters to represent numbers.",
+        "Simple expressions and substitution.",
+        "Rules of operations with variables (basic)."
+      ],
+      "examples": [
+        "If x=3, evaluate 2x+5.",
+        "Form an expression for ‘5 more than a number n’.",
+        "Identify coefficient and variable."
+      ],
+      "outcomes": [
+        "Understand variables.",
+        "Form and evaluate expressions.",
+        "Recognize parts of expressions."
+      ],
+      "practice": [
+        { "q": "If x=3, 2x+5 =", "answer": "11", "solution": "2×3+5=6+5=11." },
+        { "q": "Expression for 5 more than n", "answer": "n+5", "solution": "n + 5." }
+      ],
+      "quiz": [
+        { "id": "a1", "type": "mcq", "text": "In 7x, coefficient is", "options": ["7","x","7x","1"], "answer": 0, "difficulty": "easy" },
+        { "id": "a2", "type": "fib", "text": "If y=4, y+6 = ____.", "answer": "10", "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "symmetry",
+      "title": "Symmetry",
+      "tags": ["Line of Symmetry"],
+      "concepts": [
+        "Line symmetry of simple shapes.",
+        "Mirror images.",
+        "Order and axis of symmetry (intro)."
+      ],
+      "examples": [
+        "Find lines of symmetry in a rectangle.",
+        "Draw mirror image across a line.",
+        "Identify symmetrical letters."
+      ],
+      "outcomes": [
+        "Identify symmetrical figures.",
+        "Draw/reflection across a line.",
+        "Relate symmetry to patterns."
+      ],
+      "practice": [
+        { "q": "A square has ____ lines of symmetry", "answer": "4", "solution": "Two diagonals and two medians." },
+        { "q": "Letter with vertical symmetry among {A,B,C}", "answer": "A", "solution": "A has vertical line symmetry." }
+      ],
+      "quiz": [
+        { "id": "s1", "type": "mcq", "text": "Rectangle has ____ lines of symmetry", "options": ["1","2","3","4"], "answer": 1, "difficulty": "easy" }
+      ]
+    },
+
+    {
+      "id": "practical-geometry",
+      "title": "Practical Geometry",
+      "tags": ["Compass", "Construction"],
+      "concepts": [
+        "Drawing a circle with given radius.",
+        "Constructing perpendiculars and bisectors.",
+        "Measuring angles with protractor."
+      ],
+      "examples": [
+        "Construct a perpendicular bisector.",
+        "Draw a 60° angle using compass.",
+        "Copy a given line segment."
+      ],
+      "outcomes": [
+        "Use ruler, compass, protractor.",
+        "Perform basic constructions.",
+        "Understand steps of construction."
+      ],
+      "practice": [
+        { "q": "Tool to draw a circle?", "answer": "compass", "solution": "Use a compass with fixed radius." },
+        { "q": "Bisector divides a segment into ____ parts", "answer": "two equal", "solution": "By definition." }
+      ],
+      "quiz": [
+        { "id": "pg1", "type": "mcq", "text": "Instrument to measure angle is", "options": ["ruler","compass","protractor","divider"], "answer": 2, "difficulty": "easy" }
+      ]
+    }
+  ]
+}
